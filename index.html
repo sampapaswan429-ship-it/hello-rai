@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gift Card</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  animation: pop 1.2s ease;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+h1 {
+  color: #ff4d6d;
+  animation: glow 1.5s infinite alternate;
+}
+@keyframes pop {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+@keyframes glow {
+  from { text-shadow: 0 0 5px pink; }
+  to { text-shadow: 0 0 20px red; }
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎁 Hello Rai ❤️</h1>
+    <p>You are special ✨</p>
+  </div>
+</body>
+</html>
